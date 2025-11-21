@@ -88,3 +88,25 @@ et de la vous verrez que le routeur a attribué plein d'ip en dhcp et le pool es
 
 et de la si on actve le routeur dhcp pirate et le pc, le pc recevra l'ip en dhcp sur serveur pirate et ce avec une passerelle qui pointe vers le red-01
 
+
+## 🛡️ Contre-mesure : DHCP Snooping
+
+La protection la plus efficace contre le DHCP Spoofing est **DHCP Snooping**.
+
+Lorsqu’il est activé :
+
+- Le switch classe les ports en :
+  - **trusted** (ports fiables, où se trouve le vrai serveur DHCP)
+  - **untrusted** (ports utilisateurs)
+
+- Les **réponses DHCP** ne sont autorisées **qu’en provenance des ports trusted**.
+
+- Toute réponse DHCP provenant d’un port **untrusted** est **automatiquement bloquée**.
+
+- (Optionnel mais courant) : si le nombre de requêtes **DHCP Discover** provenant d’un port untrusted est trop élevé  
+  → le *rate limiting DHCP* peut **désactiver le port** pour protéger le réseau.
+
+➡️ Cela empêche totalement un faux serveur DHCP de fonctionner sur un port utilisateur.
+
+
+
