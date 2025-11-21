@@ -71,7 +71,20 @@ C’est le scénario typique :
 
 ---
 
-# 🔍 Détection d’un DHCP Flooding / Spoofing
+# 🔍 réalisation de l'attaque 
 
-## 1️⃣ Vérifier les baux DHCP
+```
+sudo yersinia -I
+```
+il faut ensuite se placer sur le mode dhcp, appuyer sur x et selectionner sending DISCOVER packet
+
+sur le routeur (qui fait office de dhcp)
+
+```
+show ip dhcp binding
+```
+
+et de la vous verrez que le routeur a attribué plein d'ip en dhcp et le pool est vide 
+
+et de la si on actve le routeur dhcp pirate et le pc, le pc recevra l'ip en dhcp sur serveur pirate et ce avec une passerelle qui pointe vers le red-01
 
