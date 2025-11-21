@@ -13,7 +13,7 @@ Il fonctionne en **broadcast**, ce qui le rend vulnérable à plusieurs attaques
 
 ---
 
-# 🧨 1. DHCP Flooding (ou DHCP Starvation)
+# 1. DHCP Flooding (ou DHCP Starvation)
 
 ## ⚡ Définition
 
@@ -40,7 +40,7 @@ Il s’agit d’une attaque **DoS réseau** visant l’infrastructure DHCP.
 
 ---
 
-# 🧨 2. DHCP Spoofing (Rogue DHCP)
+# 2. DHCP Spoofing (Rogue DHCP)
 
 ## ⚡ Définition
 
@@ -58,7 +58,7 @@ L’attaquant peut ainsi imposer :
 
 ---
 
-# 🎭 Combinaison : DHCP Flooding + DHCP Spoofing
+# Combinaison : DHCP Flooding + DHCP Spoofing
 
 C’est le scénario typique :
 
