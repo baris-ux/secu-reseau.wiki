@@ -1,6 +1,6 @@
 # 🛑 Attaque : CDP Flooding
 
-## 🎯 Qu’est-ce que CDP ?
+## Qu’est-ce que CDP ?
 
 Le **Cisco Discovery Protocol (CDP)** est un protocole propriétaire Cisco utilisé pour :
 - découvrir automatiquement les équipements voisins  
@@ -12,7 +12,7 @@ CDP fonctionne en **Layer 2 (Ethernet)** et envoie périodiquement des **CDP pac
 
 ---
 
-## 🧨 Qu’est-ce que le CDP Flooding ?
+## Qu’est-ce que le CDP Flooding ?
 
 Le **CDP Flooding** consiste à envoyer une grande quantité de **faux paquets CDP** vers un switch Cisco afin :
 
@@ -29,11 +29,11 @@ Cette attaque fonctionne car **CDP n’est pas authentifié** et est traité **e
 
 Un attaquant peut provoquer :
 
-- 📉 **Élévation CPU** des switches  
-- 🧊 **Ralenti ou freeze** de l’interface CLI  
-- ❌ **Indisponibilité CDP** (plus de détection automatique)  
-- 🌐 Perturbation du routing dynamique dépendant de voisins (EIGRP, etc.)  
-- 🔌 Dans certains cas : **redémarrage** du switch  
+- **Élévation CPU** des switches  
+- **Ralenti ou freeze** de l’interface CLI  
+- **Indisponibilité CDP** (plus de détection automatique)  
+- Perturbation du routing dynamique dépendant de voisins (EIGRP, etc.)  
+- Dans certains cas : **redémarrage** du switch  
 
 Le CDP Flooding ne permet pas un MITM direct, mais **il perturbe et dégrade le réseau**, ce qui peut faciliter d’autres attaques.
 
