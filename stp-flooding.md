@@ -86,3 +86,49 @@ Les switches devraient maintenant indiquer que RED-01 est devenu Root Bridge.
 
 Sur RED-01 :
     sudo tcpdump
+
+
+# BPDU Guard
+
+**BPDU Guard** est une protection utilisée sur les switches pour empêcher un appareil non autorisé (PC, imprimante, objet connecté, etc.) de participer au **Spanning Tree Protocol (STP)**.
+
+## Pourquoi l’utiliser ?
+
+Un appareil mal configuré ou malveillant pourrait envoyer des **BPDU** et perturber STP, provoquant notamment :
+
+- des boucles réseau,
+- un changement de root bridge,
+- des coupures ou instabilités réseau,
+- un comportement anormal du spanning-tree.
+
+**BPDU Guard bloque ce risque.**
+
+---
+
+## 🧠 Fonctionnement
+
+BPDU Guard est activé sur les **ports “edge”** (ports où se branchent les utilisateurs).
+
+Ensuite :
+
+- 📥 Si un port configuré avec BPDU Guard **reçoit une BPDU**,  
+  → le switch considère cela comme *anormal* (un PC ne doit pas envoyer de BPDU).  
+- 🔥 Le switch **désactive immédiatement le port** pour protéger le réseau.
+
+Le port passe alors en état **err-disabled** (désactivation volontaire par sécurité).
+
+---
+
+## 🔒 À quoi sert BPDU Guard ?
+
+BPDU Guard empêche :
+
+- 👉 qu’un PC se fasse passer pour un switch,  
+- 👉 qu’un appareil tente de devenir *root STP*,  
+- 👉 qu’un switch mal câblé provoque une **boucle réseau**,  
+- 👉 toute tentative involontaire ou malveillante de manipuler STP.
+
+---
+
+BPDU Guard est donc une protection **essentielle** pour sécuriser les ports utilisateurs et garantir la stabilité du spanning-tree.
+
