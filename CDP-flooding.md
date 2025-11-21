@@ -51,6 +51,12 @@ Un attaquant envoie des milliers de faux paquets CDP avec :
 # Comment réaliser l'attaque 
 
 ```
+sudo yersinia -I ==> se place en mode CDP ==> touche x ==> flooding cdp table
+```
+
+pour voir si l'attaque à eu lieu : 
+
+```
 show cdp neighbors
 ```
 
