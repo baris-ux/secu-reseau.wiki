@@ -1,6 +1,6 @@
 # ARP et ARP Cache Poisoning
 
-## 🧠 1. ARP, c’est quoi ?
+## 1. ARP, c’est quoi ?
 
 Dans un réseau local (LAN), un PC communique en utilisant :
 
@@ -23,7 +23,7 @@ Le PC enregistre alors cette correspondance IP ↔ MAC dans son **cache ARP**.
 
 ---
 
-## 🔥 2. ARP Cache Poisoning : explication simple
+## 2. ARP Cache Poisoning : explication simple
 
 Le **ARP cache poisoning** (ou ARP spoofing) consiste à envoyer de **fausses réponses ARP** pour tromper un appareil du réseau.
 
