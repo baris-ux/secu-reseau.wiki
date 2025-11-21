@@ -1,6 +1,6 @@
 # 🛑 Attaque : DHCP Flooding & DHCP Spoofing
 
-## 🎯 Qu’est-ce que le DHCP ?
+## Qu’est-ce que le DHCP ?
 
 Le protocole DHCP (Dynamic Host Configuration Protocol) attribue automatiquement aux clients :
 - une adresse IP  
@@ -15,7 +15,7 @@ Il fonctionne en **broadcast**, ce qui le rend vulnérable à plusieurs attaques
 
 # 1. DHCP Flooding (ou DHCP Starvation)
 
-## ⚡ Définition
+## Définition
 
 Le **DHCP Flooding** consiste à envoyer massivement de fausses requêtes DHCP (DISCOVER/REQUEST), chacune semblant provenir d'un “nouveau client”.  
 Le serveur DHCP :
@@ -31,10 +31,10 @@ Le serveur DHCP :
 
 ## ⚠️ Conséquences du DHCP Flooding
 
-- ❌ Épuisement du pool DHCP  
-- 🙅 Perte de connectivité réseau pour les clients légitimes  
-- 🌐 Incapacité d’accéder au LAN / Internet  
-- 📉 Perturbation des services dépendant du DHCP (VoIP, WiFi, PC entreprise)  
+- Épuisement du pool DHCP  
+- Perte de connectivité réseau pour les clients légitimes  
+- Incapacité d’accéder au LAN / Internet  
+- Perturbation des services dépendant du DHCP (VoIP, WiFi, PC entreprise)  
 
 Il s’agit d’une attaque **DoS réseau** visant l’infrastructure DHCP.
 
@@ -42,7 +42,7 @@ Il s’agit d’une attaque **DoS réseau** visant l’infrastructure DHCP.
 
 # 2. DHCP Spoofing (Rogue DHCP)
 
-## ⚡ Définition
+## Définition
 
 Le **DHCP Spoofing** consiste à déployer un **faux serveur DHCP** sur le réseau afin de :
 - répondre **plus vite** que le serveur légitime
