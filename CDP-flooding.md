@@ -48,6 +48,12 @@ Un attaquant envoie des milliers de faux paquets CDP avec :
 - de fausses versions IOS
 - de faux ports
 
+# Comment réaliser l'attaque 
+
+```
+show cdp neighbors
+```
+
 Ces paquets surchargent la mémoire et le CPU du switch Cisco.
 
 ---
