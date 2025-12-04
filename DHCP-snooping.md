@@ -1,6 +1,6 @@
 # DHCP Snooping (explication simple)
 
-## 🎯 Objectif
+## Objectif
 
 Le **DHCP Snooping** sert à protéger le réseau contre :
 
@@ -15,7 +15,7 @@ Principe fondamental :
 
 ---
 
-# 🎯 Fonctionnement de DHCP Snooping
+# Fonctionnement de DHCP Snooping
 
 Le switch classe les ports en deux catégories :
 
@@ -109,3 +109,20 @@ Rendez vous sur votre console et vérifier si vous avez bien reçu une adresse i
 cisco@red-01:~$ hostname -I
 10.1.0.51 
 ```
+
+Une fois que c'est fait rendez vous sur le VnC et entrez
+
+```bash
+yersinia -I
+```
+
+une fois arriver sur yersinia 
+
+* rendez vous sur le menu dhcp F2
+* appuyer sur x
+* et faite dhcp discover
+
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/e2353027-4f67-4182-ac1a-1f14734f84cc" />
+
+appuyer rapidement sur ```q``` une fois l'attaque lancé sinon ca risque de crash
+
