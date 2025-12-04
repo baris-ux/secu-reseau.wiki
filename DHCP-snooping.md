@@ -126,3 +126,69 @@ une fois arriver sur yersinia
 
 appuyer rapidement sur ```q``` une fois l'attaque lancé sinon ca risque de crash
 
+### Sur RT-01
+
+revenez sur votre routeur/dhcp pour vérifier si l'attaque a bien eu lieu en faisant ```ip dhcp binding```
+et vous aurez quelque chose comme ceci
+
+```bash
+RT-01#show ip dhcp binding
+Bindings from all pools not associated with VRF:
+IP address      Client-ID/              Lease expiration        Type       State      Interface
+                Hardware address/
+                User name
+10.1.0.51       ffb5.5e67.ff00.0200.    Dec 05 2025 10:06 PM    Automatic  Active     Ethernet0/0
+                00ab.11bb.d6fd.d8d9.
+                82a5.e8
+10.1.0.52       ffe8.9744.211a          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.53       36a2.a007.f995          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.54       d7ba.bb1f.7bcc          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.55       76fe.5210.b3c5          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.56       5f14.2872.bb3a          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.57       744f.b056.3e62          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.58       07f4.ff1d.6752          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.59       3f22.751d.c434          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.60       01f1.2c0e.94dc          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.61       ba9f.3034.2785          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.62       1160.4632.49c0          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.63       b7fc.e23c.e83c          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.64       ff9f.9e3c.cbbb          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.65       982a.ef73.be71          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.66       dacd.e73c.96b9          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.67       3a09.1d57.58b8          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.68       3954.7e7f.2f0a          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.69       c51d.8e30.4a2e          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.70       6451.4605.1c5d          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.71       41c4.bc2f.31dd          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.72       dd4b.fa4b.221a          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.73       a170.ce4e.dea9          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.74       431e.474e.23ff          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.75       affa.f363.b86b          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.76       0d17.ab44.8db2          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.77       d249.0d27.10ee          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.78       ae26.2a4c.7aaa          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.79       0060.f84a.75cf          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.80       42df.0307.7fc9          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.81       69f1.ca4f.08f1          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.82       deed.3715.8c21          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.83       f663.6b45.cd56          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.84       15a6.a505.b4f7          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.85       2851.f033.6502          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.86       f69d.da36.1679          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.87       3c5d.5a02.a7ec          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.88       1f29.1a6a.071f          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.89       b829.cf6c.c37f          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.90       be60.6c3d.2a75          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.91       a656.d514.e379          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.92       d0be.e768.5bdc          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.93       ebee.0879.901a          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.94       03e7.d21f.ec92          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.95       2cac.da3d.1bed          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.96       84d9.e802.3aab          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.97       6273.c26a.82df          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.98       3998.8d34.8707          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+10.1.0.99       7a09.d72c.8178          Dec 04 2025 10:20 PM    Automatic  Selecting  Ethernet0/0
+```
+
+Comme vous pouvez les constastez toutes les adresses ip du pool de mon dhcp sont déja attribué 
+
