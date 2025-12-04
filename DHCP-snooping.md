@@ -83,3 +83,19 @@ ip dhcp excluded-address 10.1.0.151 10.1.0.254
 ip dhcp pool ROGUE_POOL
 ```
 
+Sur le routeur RT-01
+
+pareille sauf qu'on va configurer une avec une plage différent 
+
+
+
+```bash
+ROGUE-01(dhcp-config)#ip dhcp pool ROGUE_POOL
+ROGUE-01(dhcp-config)#network 10.1.0.0 255.255.255.0
+ROGUE-01(dhcp-config)#Default-router 10.1.0.254 
+ROGUE-01(dhcp-config)#dns-server 8.8.8.8
+
+# on va exclure les adresse suivant
+ROGUE-01(dhcp-config)#ip dhcp excluded-address 10.1.0.1 10.1.0.50
+ROGUE-01(dhcp-config)#ip dhcp excluded-address 10.1.0.100 10.1.0.254
+```
