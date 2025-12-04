@@ -103,7 +103,7 @@ ROGUE-01(dhcp-config)#ip dhcp excluded-address 10.1.0.100 10.1.0.254
 ```
 ### Sur le RED-01
 
-Rendez vous sur votre console et vérifier si vous avez bien reçu une adresse ip du serveur dhcp (le vrai) pour cela vous pouvez utiliser la commande ```bash hostname -I``` et normalement vous devrez avoir 
+Rendez vous sur votre console et vérifier si vous avez bien reçu une adresse ip du serveur dhcp (le vrai) pour cela vous pouvez utiliser la commande ```hostname -I``` et normalement vous devrez avoir 
 
 ```bash
 cisco@red-01:~$ hostname -I
