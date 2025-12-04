@@ -58,6 +58,8 @@ Le switch **laisse passer librement** les réponses DHCP provenant de ces ports.
 
 ## Réalisation du tp 
 
+### sur ROGUE-01
+
 Configurer le dhcp sur le routeur ROGUE-01
 
 ```bash
@@ -83,7 +85,7 @@ ip dhcp excluded-address 10.1.0.151 10.1.0.254
 ip dhcp pool ROGUE_POOL
 ```
 
-Sur le routeur RT-01
+### Sur le routeur RT-01
 
 pareille sauf qu'on va configurer une avec une plage différent 
 
