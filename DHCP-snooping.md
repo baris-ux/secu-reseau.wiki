@@ -192,3 +192,22 @@ IP address      Client-ID/              Lease expiration        Type       State
 
 Comme vous pouvez les constastez toutes les adresses ip du pool de mon dhcp sont déja attribué 
 
+Maintenant allumez votre desktop et votre routeur 
+votre pc est censé recevoir l'ip du dhcp rogue maintenant que le pool de rt-01 est plein
+pour en être sûr, entrez la commande ```ip a```
+
+```bash
+inserthostname-here:~$ ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 1000
+    link/ether 52:54:00:d3:29:d8 brd ff:ff:ff:ff:ff:ff
+    inet 10.1.0.101/24 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::5054:ff:fed3:29d8/64 scope link 
+       valid_lft forever preferred_lft forever
+```
