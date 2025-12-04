@@ -211,3 +211,18 @@ inserthostname-here:~$ ip a
     inet6 fe80::5054:ff:fed3:29d8/64 scope link 
        valid_lft forever preferred_lft forever
 ```
+
+## Partie 2, protection
+
+maintenant que l'attaque a réussi, rendez vous sur votre switch sw-01
+
+```bash 
+sw-0(config)#ip dhcp snooping 
+sw-0(config)#no ip dhcp snooping information option 
+sw-0(config)#ip dhcp snooping vlan 1
+sw-0(config)#interface gigabitEthernet 3/3
+sw-0(config-if)#ip dhcp snooping trust 
+sw-0(config-if)#exit
+sw-0(config)#interface range gigabitEthernet 0/0-2
+sw-0(config-if-range)#ip dhcp snooping limit rate 10
+```
