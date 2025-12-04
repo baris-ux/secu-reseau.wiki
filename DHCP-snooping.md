@@ -1,5 +1,4 @@
-# DHCP Snooping (explication simple)
-
+# DHCP Snooping 
 ## Objectif
 
 Le **DHCP Snooping** sert à protéger le réseau contre :
