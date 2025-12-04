@@ -62,8 +62,8 @@ Configurer le dhcp sur le routeur ROGUE-01
 
 ```bash
 ROGUE-01(dhcp-config)#ip dhcp pool ROGUE_POOL
-ROGUE-01(dhcp-config)#network 192.168.10.0 255.255.255.0
-ROGUE-01(dhcp-config)#Default-router 192.168.10.1
+ROGUE-01(dhcp-config)#network 10.1.0.0 255.255.255.0
+ROGUE-01(dhcp-config)#Default-router 10.1.0.254 
 ROGUE-01(dhcp-config)#dns-server 8.8.8.8
 ```
 
