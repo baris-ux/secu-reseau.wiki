@@ -56,4 +56,20 @@ Le switch **laisse passer librement** les réponses DHCP provenant de ces ports.
 
 ---
 
-DHCP Snooping garantit ainsi que seule l’infrastructure autorisée peut fournir des adresses IP, tout en bloquant les comportements suspects sur les ports utilisateurs.
+## Réalisation du tp 
+
+Configurer le dhcp sur le routeur ROGUE-01
+
+```bash
+ROGUE-01(dhcp-config)#ip dhcp pool LAN
+ROGUE-01(dhcp-config)#network 192.168.10.0 255.255.255.0
+ROGUE-01(dhcp-config)#Default-router 192.168.10.1
+ROGUE-01(dhcp-config)#dns-server 8.8.8.8
+```
+
+N'oubliez pas d'exclure les adresse ip que vous ne voulez pas que le serveur dhcp, on veut qu'il attribue les ip dans la plage d'adresse de 101-151
+
+```bash
+ROGUE-01(dhcp-config)#ip dhcp excluded-address 10.1.0.1 10.1.0.100
+ROGUE-01(dhcp-config)#ip dhcp excluded-address 10.1.0.151 10.1.0.254
+```
