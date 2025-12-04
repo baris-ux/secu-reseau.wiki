@@ -67,7 +67,7 @@ Cela permet à RED-01 d’envoyer des BPDU falsifiées.
 
 ## 4️⃣ Lancer l’attaque avec Yersinia
 
-    sudo yersinia -G
+    sudo yersinia -I
 
 Yersinia permet de générer des BPDU falsifiées.
 
@@ -111,9 +111,9 @@ BPDU Guard est activé sur les **ports “edge”** (ports où se branchent les 
 
 Ensuite :
 
-- 📥 Si un port configuré avec BPDU Guard **reçoit une BPDU**,  
+- Si un port configuré avec BPDU Guard **reçoit une BPDU**,  
   → le switch considère cela comme *anormal* (un PC ne doit pas envoyer de BPDU).  
-- 🔥 Le switch **désactive immédiatement le port** pour protéger le réseau.
+- Le switch **désactive immédiatement le port** pour protéger le réseau.
 
 Le port passe alors en état **err-disabled** (désactivation volontaire par sécurité).
 
