@@ -73,3 +73,13 @@ N'oubliez pas d'exclure les adresse ip que vous ne voulez pas que le serveur dhc
 ROGUE-01(dhcp-config)#ip dhcp excluded-address 10.1.0.1 10.1.0.100
 ROGUE-01(dhcp-config)#ip dhcp excluded-address 10.1.0.151 10.1.0.254
 ```
+
+Vous pouvez taper la commande ```bash bash show run | include dhcp``` pour vérifier que vous avez créer le pool correctement :+1: 
+
+```bash
+ROGUE-01#show run | include dhcp
+ip dhcp excluded-address 10.1.0.1 10.1.0.100
+ip dhcp excluded-address 10.1.0.151 10.1.0.254
+ip dhcp pool ROGUE_POOL
+```
+
