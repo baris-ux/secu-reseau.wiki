@@ -1,6 +1,9 @@
 # DHCP Snooping 
 ## Objectif
 
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/ade4b192-b4f4-4bf9-9c15-428c019ade8b" />
+
+
 Le **DHCP Snooping** sert à protéger le réseau contre :
 
 - les attaques de **DHCP Flooding** (trop de requêtes qui saturent le serveur),
